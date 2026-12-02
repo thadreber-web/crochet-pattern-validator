@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/tunisian-1.0.json",
+  "title": "Tunisian Crochet Pattern Schema v1.0",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "amig-1.0.json"
+    }
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "tunisian-1.0"
+    },
+    "parts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "rows",
+          "start_total"
+        ],
+        "properties": {
+          "rows": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "n",
+                "forward_ops",
+                "return_ops",
+                "stitch_total"
+              ],
+              "properties": {
+                "n": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "forward_ops": {
+                  "type": "string"
+                },
+                "return_ops": {
+                  "type": "string"
+                },
+                "stitch_total": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

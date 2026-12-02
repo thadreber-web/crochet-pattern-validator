@@ -1,0 +1,73 @@
+{
+  "schema_version": "amig-1.0",
+  "meta": {
+    "name": "Example Amigurumi Cat Head",
+    "skill": "beginner",
+    "terminology": "US",
+    "units": "in",
+    "gauge": {
+      "per_10cm": 18
+    },
+    "hook_mm": 3.5,
+    "yarn_weight": "Worsted"
+  },
+  "construction": {
+    "worked_in": "spiral"
+  },
+  "parts": [
+    {
+      "id": "face",
+      "name": "Face",
+      "start_total": 6,
+      "rounds": [
+        { "n": 1, "ops": "(inc) x 6", "stitch_total": 12 },
+        { "n": 2, "ops": "(sc, inc) x 6", "stitch_total": 18 },
+        { "n": 3, "ops": "(2 sc, inc) x 6", "stitch_total": 24 },
+        { "n": 4, "ops": "(3 sc, inc) x 6", "stitch_total": 30 },
+        { "n": 5, "ops": "(3 sc, inc, sc, inc) x 3", "stitch_total": 36 },
+        { "n": 6, "ops": "(4 sc, inc, sc, inc) x 3", "stitch_total": 42 },
+        { "n": 7, "ops": "(5 sc, inc) x 6", "stitch_total": 48 },
+        { "n": 8, "ops": "(6 sc, inc) x 6", "stitch_total": 54 },
+        { "n": 9, "ops": "(7 sc, inc) x 6", "stitch_total": 60 },
+        { "n": 10, "ops": "(4 sc, inc, 4 sc, inc, 6 sc, inc, 4 sc, inc, 4 sc, inc, 6 sc, inc)", "stitch_total": 66 },
+        { "n": 11, "ops": "(10 sc, dec) x 6", "stitch_total": 60 },
+        { "n": 12, "ops": "(9 sc, dec) x 6", "stitch_total": 54 },
+        { "n": 13, "ops": "(8 sc, dec) x 6", "stitch_total": 48 }
+      ]
+    },
+    {
+      "id": "ear_left",
+      "name": "Left Ear",
+      "start_total": 3,
+      "rounds": [
+        { "n": 1, "ops": "(sc) x 3", "stitch_total": 3 },
+        { "n": 2, "ops": "(sc, inc) x 3", "stitch_total": 6 },
+        { "n": 3, "ops": "(2 sc, inc) x 3", "stitch_total": 9 }
+      ]
+    },
+    {
+      "id": "ear_right",
+      "name": "Right Ear",
+      "start_total": 3,
+      "rounds": [
+        { "n": 1, "ops": "(sc) x 3", "stitch_total": 3 },
+        { "n": 2, "ops": "(sc, inc) x 3", "stitch_total": 6 },
+        { "n": 3, "ops": "(2 sc, inc) x 3", "stitch_total": 9 }
+      ]
+    }
+  ],
+  "assembly": [
+    {
+      "action": "sew",
+      "part_id": "ear_left",
+      "target": "face",
+      "note": "Position left ear slightly offset around round 9"
+    },
+    {
+      "action": "sew",
+      "part_id": "ear_right",
+      "target": "face",
+      "note": "Position right ear mirrored around round 9"
+    }
+  ]
+}

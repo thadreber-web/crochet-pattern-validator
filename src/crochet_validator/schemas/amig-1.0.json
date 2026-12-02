@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/schemas/amig-1.0.json",
+  "title": "Amigurumi Pattern Schema v1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "meta",
+    "construction",
+    "parts",
+    "assembly"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "amig-1.0"
+    },
+    "meta": {
+      "type": "object",
+      "required": [
+        "name",
+        "skill",
+        "terminology",
+        "units",
+        "gauge",
+        "hook_mm",
+        "yarn_weight"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "skill": {
+          "type": "string",
+          "enum": [
+            "beginner",
+            "intermediate",
+            "advanced",
+            "expert"
+          ]
+        },
+        "terminology": {
+          "type": "string",
+          "enum": [
+            "US",
+            "UK"
+          ]
+        },
+        "units": {
+          "type": "string",
+          "enum": [
+            "in",
+            "cm"
+          ]
+        },
+        "gauge": {
+          "type": "object",
+          "required": [
+            "per_10cm"
+          ],
+          "properties": {
+            "per_10cm": {
+              "type": "integer",
+              "minimum": 6
+            }
+          }
+        },
+        "hook_mm": {
+          "type": "number",
+          "minimum": 2,
+          "maximum": 10
+        },
+        "yarn_weight": {
+          "type": "string"
+        }
+      }
+    },
+    "construction": {
+      "type": "object",
+      "required": [
+        "worked_in"
+      ],
+      "properties": {
+        "worked_in": {
+          "type": "string",
+          "enum": [
+            "spiral",
+            "joined",
+            "flat"
+          ]
+        }
+      }
+    },
+    "parts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "rounds",
+          "start_total"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "start_total": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "notes": {
+            "type": "string"
+          },
+          "rounds": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "n",
+                "ops",
+                "stitch_total"
+              ],
+              "properties": {
+                "n": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "ops": {
+                  "type": "string"
+                },
+                "stitch_total": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "assembly": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "action",
+          "note"
+        ],
+        "properties": {
+          "action": {
+            "type": "string"
+          },
+          "part_id": {
+            "type": "string"
+          },
+          "target": {
+            "type": "string"
+          },
+          "note": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

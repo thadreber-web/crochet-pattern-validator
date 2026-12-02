@@ -1,0 +1,34 @@
+{
+  "schema_version": "amig-1.0",
+  "meta": {
+    "name": "Simulated LLM Output With Cascading Math Drift",
+    "skill": "beginner",
+    "terminology": "US",
+    "units": "in",
+    "gauge": {
+      "per_10cm": 16
+    },
+    "hook_mm": 4.0,
+    "yarn_weight": "Worsted"
+  },
+  "construction": {
+    "worked_in": "spiral"
+  },
+  "parts": [
+    {
+      "id": "shell",
+      "name": "Turtle Shell",
+      "start_total": 6,
+      "rounds": [
+        { "n": 1, "ops": "6 sc in magic ring", "stitch_total": 6 },
+        { "n": 2, "ops": "(inc) x 6", "stitch_total": 12 },
+        { "n": 3, "ops": "(sc, inc) x 6", "stitch_total": 18 },
+        { "n": 4, "ops": "(2 sc, inc) x 6", "stitch_total": 24 },
+        { "n": 5, "ops": "(3 sc, inc) x 6", "stitch_total": 30 },
+        { "n": 6, "ops": "(4 sc, inc) x 6", "stitch_total": 42 },
+        { "n": 7, "ops": "sc around", "stitch_total": 42 }
+      ]
+    }
+  ],
+  "assembly": []
+}
